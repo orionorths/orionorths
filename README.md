@@ -18,5 +18,5 @@
   Don't turn on the light for someone who thinks he sees in the dark, He'll only complain that it's blinding.
 
 
-return "still building"
+return "optimizing, perpetually"
 ```
