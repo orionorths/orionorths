@@ -8,7 +8,7 @@
 
 -- what I do
   data structures & operations · system architecture · game design
-  philosophy, for the love of it
+  philosophy, for the love of it.
 
 -- lines
   Not every closed door is locked - Push.
